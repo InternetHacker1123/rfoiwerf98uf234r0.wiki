@@ -48,8 +48,7 @@ http://localhost:8888/getRasp
 Тело запроса:
 ```
 {
-    "Login": "<ECAMPUS USER LOGIN>",
-    "Date": "2024-09-09T00:00:00.000Z"
+    "Login": "<ECAMPUS USER LOGIN>"
 }
 
 ```
@@ -188,8 +187,7 @@ http://localhost:8888/getTeachers
 Тело запроса:
 ```
 {
-    "Login": "<ECAMPUS USER LOGIN>",
-    "Date": "<2024-09-09T00:00:00.000Z>"
+    "Login": "<ECAMPUS USER LOGIN>"
 }
 
 ```
