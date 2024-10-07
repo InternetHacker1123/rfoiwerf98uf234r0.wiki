@@ -23,7 +23,7 @@ Authorization: Bearer <API TOKEN>
 Запрос для аутентификации пользователя.
 Выполняется при логине пользователя в приложении
 ```
-http://localhost:8888/authUser
+http://localhost:8889/authUser
 ```
 Тело запроса:
 ```
@@ -43,7 +43,7 @@ http://localhost:8888/authUser
 ```
 ## Получение расписания
 ```
-http://localhost:8888/getRasp
+http://localhost:8889/getRasp
 ```
 Тело запроса:
 ```
@@ -182,7 +182,7 @@ http://localhost:8888/getRasp
 
 ## Получение списка преподавателей
 ```
-http://localhost:8888/getTeachers
+http://localhost:8889/getTeachers
 ```
 Тело запроса:
 ```
@@ -382,7 +382,7 @@ http://localhost:8888/getStat
 ## Получение зачетки
 
 ```
-http://localhost:8888/getZachetka
+http://localhost:8889/getZachetka
 ```
 Тело запроса:
 ```
@@ -745,7 +745,7 @@ http://localhost:8888/getZachetka
 ## Получение информации о wi-fi
 
 ```
-http://localhost:8888/getWiFi
+http://localhost:8889/getWiFi
 ```
 Тело запроса:
 ```
@@ -765,7 +765,7 @@ http://localhost:8888/getWiFi
 ## Получение профиля
 
 ```
-http://localhost:8888/getProfile
+http://localhost:8889/getProfile
 ```
 Тело запроса:
 ```
